@@ -1,0 +1,7 @@
+/* Match Vuetify theme token — avoid a fixed hex on `.v-application` or it overrides `theme.colors.background`. */
+html,
+body,
+#app {
+  background-color: rgb(var(--v-theme-background));
+}
+

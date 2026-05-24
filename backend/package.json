@@ -1,0 +1,20 @@
+{
+  "name": "dholandvows-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node app/index.js",
+    "start": "node app/index.js",
+    "seed:rsvp": "node scripts/seed-rsvp-couple-1.mjs",
+    "migrate:rsvp-couple-id": "node scripts/run-migrate-rsvp-couple-id.mjs",
+    "migrate:rsvp-drop-question-key": "node scripts/run-migrate-rsvp-drop-question-key.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.13.1"
+  }
+}
